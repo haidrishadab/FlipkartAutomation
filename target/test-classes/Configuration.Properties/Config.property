@@ -1,0 +1,6 @@
+browser=chrome
+url=https://www.flipkart.com/
+
+implicitWait=10
+sauceUserName=oauth-shadabhaidri.work-58841
+sauceAccessKey=bd237008-b958-4953-acdb-df00b7c91086
