@@ -7,44 +7,45 @@
   <version>0.0.1-SNAPSHOT</version>
 
   <build>
-    <plugins>
-      <!-- Compiler plugin -->
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.14.0</version>
-        <configuration>
-          <source>21</source>
-          <target>21</target>
-          <encoding>UTF-8</encoding>
-        </configuration>
-      </plugin>
+  <plugins>
+    <!-- Compiler plugin -->
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-compiler-plugin</artifactId>
+      <version>3.14.0</version>
+      <configuration>
+        <source>21</source>
+        <target>21</target>
+        <encoding>UTF-8</encoding>
+      </configuration>
+    </plugin>
 
-      <!-- Surefire plugin for running tests -->
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.2.5</version> <!-- updated for JDK 21 -->
-        <configuration>
-          <suiteXmlFiles>
-            <suiteXmlFile>testng.xml</suiteXmlFile>
-          </suiteXmlFiles>
-          <argLine>
-            --add-opens jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED
-          </argLine>
-        </configuration>
-      </plugin>
-    </plugins>
-  </build>
+    <!-- Surefire plugin for running TestNG tests -->
+    <plugin>
+      <groupId>org.apache.maven.plugins</groupId>
+      <artifactId>maven-surefire-plugin</artifactId>
+      <version>3.5.3</version> <!-- as per your version -->
+      <configuration>
+        <suiteXmlFiles>
+          <suiteXmlFile>testng.xml</suiteXmlFile>
+        </suiteXmlFiles>
+        <argLine>
+          --add-opens jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED
+        </argLine>
+      </configuration>
+    </plugin>
+  </plugins>
+</build>
+
 
   <dependencies>
   
-  <dependency>
-    <groupId>io.github.bonigarcia</groupId>
-    <artifactId>webdrivermanager</artifactId>
-    <version>5.9.2</version>
-    <scope>test</scope>
-</dependency>
+  <!-- https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
+	<dependency>
+	    <groupId>io.github.bonigarcia</groupId>
+	    <artifactId>webdrivermanager</artifactId>
+	    <version>6.2.0</version>
+	</dependency>
 
   
   <dependency>
@@ -90,12 +91,7 @@
       <version>7.27.0</version>
     </dependency>
 
-    <!-- WebDriver Manager -->
-    <dependency>
-      <groupId>io.github.bonigarcia</groupId>
-      <artifactId>webdrivermanager</artifactId>
-      <version>5.6.2</version>
-    </dependency>
+    
 
     <!-- Logging -->
     <dependency>
