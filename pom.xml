@@ -6,36 +6,37 @@
   <artifactId>FlipkartAutomation</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 
-  <build>
-  <plugins>
-    <!-- Compiler plugin -->
-    <plugin>
-      <groupId>org.apache.maven.plugins</groupId>
-      <artifactId>maven-compiler-plugin</artifactId>
-      <version>3.14.0</version>
-      <configuration>
-        <source>21</source>
-        <target>21</target>
-        <encoding>UTF-8</encoding>
-      </configuration>
-    </plugin>
+ <build>
+    <plugins>
+        <!-- Compiler plugin -->
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.14.0</version>
+            <configuration>
+                <source>21</source>
+                <target>21</target>
+                <encoding>UTF-8</encoding>
+            </configuration>
+        </plugin>
 
-    <!-- Surefire plugin for running TestNG tests -->
-    <plugin>
-      <groupId>org.apache.maven.plugins</groupId>
-      <artifactId>maven-surefire-plugin</artifactId>
-      <version>3.5.3</version> <!-- as per your version -->
-      <configuration>
-        <suiteXmlFiles>
-          <suiteXmlFile>testng.xml</suiteXmlFile>
-        </suiteXmlFiles>
-        <argLine>
-          --add-opens jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED
-        </argLine>
-      </configuration>
-    </plugin>
-  </plugins>
+        <!-- Surefire plugin for running TestNG tests -->
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-surefire-plugin</artifactId>
+            <version>3.5.3</version> <!-- your required version -->
+            <configuration>
+                <suiteXmlFiles>
+                    <suiteXmlFile>testng.xml</suiteXmlFile>
+                </suiteXmlFiles>
+                <argLine>
+                    --add-opens jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED
+                </argLine>
+            </configuration>
+        </plugin>
+    </plugins>
 </build>
+
 
 
   <dependencies>
