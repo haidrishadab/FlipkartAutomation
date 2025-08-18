@@ -1,12 +1,11 @@
-package Stepdefinitions;
+package stepDefinitions;
 
-import Baseclass.libarrayclass;
+import baseclass.LibraryClass;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
 
-public class Hooks extends libarrayclass{
-	@Before
-    
+public class Hooks extends LibraryClass{
+	 @Before
 	 public void setUp() throws Exception {
 		initializeBrowser();
 		openApplication();

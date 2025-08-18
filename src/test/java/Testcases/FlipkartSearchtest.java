@@ -4,56 +4,44 @@ import java.io.IOException;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
-import Baseclass.libarrayclass;
-import Pages.FlipkartResultPage;
-import Pages.FlipkartSearchpage;
-import Utilities.Reusablefunctions;
+import baseclass.LibraryClass;
+import pages.FlipkartSearchPage;
+import utilities.ReusableFunctions;
 
-
-public class FlipkartSearchtest extends libarrayclass {
-	Reusablefunctions re;
-    FlipkartSearchpage search;
-    private static final Logger logger = LogManager.getLogger(libarrayclass.class);
-   
-
-   
+public class FlipkartSearchtest extends LibraryClass {
+    
+    ReusableFunctions re;
+    FlipkartSearchPage search;
+    private static final Logger logger = LogManager.getLogger(FlipkartSearchtest.class);
 
     @BeforeTest
     public void openapp() {
-    	
-    	
         initializeBrowser();
         openApplication();
         logger.info("Application Launched");
-        re = new Reusablefunctions(driver);
-        search = new FlipkartSearchpage(driver);
-       
+        
+        re = new ReusableFunctions(driver);
+        search = new FlipkartSearchPage(driver);
     }
 
-    @Test(priority =1)
+    @Test(priority = 1)
     public void searchmobile() throws IOException {
         search.search("Mobiles");
-        
-        search.clicksearch(); 
+        search.clickSearchButton(); 
         logger.info("Searched Mobiles");
         
-        re.takescreenshot("src/test/resources/screenshot/flipkartsearch.png");
-        logger.info("Took screenshot");
+        re.takeScreenshot("src/test/resources/screenshot/flipkartsearch.png");
+        logger.info("Screenshot captured: flipkartsearch.png");
     }
-    
-    
 
     @AfterTest
-    public void closeapp() throws IOException {
-        
-        re.getTitle();
+    public void closeapp() {
+        logger.info("Page title: " + re.getTitle());
         closeBrowser();
-        
+        logger.info("Browser Closed");
     }
 }

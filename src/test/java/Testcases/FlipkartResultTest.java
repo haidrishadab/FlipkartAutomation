@@ -2,51 +2,61 @@ package Testcases;
 
 import java.io.IOException;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
-import Baseclass.libarrayclass;
-import Pages.FlipkartResultPage;
-import Pages.FlipkartSearchpage;
-import Utilities.Reusablefunctions;
+import baseclass.LibraryClass;
+import pages.FlipkartResultPage;
+import pages.FlipkartSearchPage;
+import utilities.ReusableFunctions;
 
-public class FlipkartResultTest extends libarrayclass{
+public class FlipkartResultTest extends LibraryClass {
 
-	Reusablefunctions re;
-    FlipkartSearchpage search;
+    ReusableFunctions re;
+    FlipkartSearchPage search;
     FlipkartResultPage result;
+    private static final Logger logger = LogManager.getLogger(FlipkartResultTest.class);
+
     @BeforeTest
-    public void openapp() {
+    public void openApp() {
         initializeBrowser();
         openApplication();
-        re = new Reusablefunctions(driver);
-        search = new FlipkartSearchpage(driver);
+        re = new ReusableFunctions(driver);
+        search = new FlipkartSearchPage(driver);
         result = new FlipkartResultPage(driver);
+        logger.info("Browser launched and application opened");
     }
 
-
-    @Test(priority =1)
-    public void searchmobile() throws IOException {
+    @Test(priority = 1)
+    public void searchMobile() throws IOException {
         search.search("Mobiles");
-        
-        search.clicksearch(); 
-        
-        re.takescreenshot("src/test/resources/screenshot/flipkartsearch.png");
+        logger.info("Entered text 'Mobiles' in search box");
+
+        search.clickSearchButton();
+        logger.info("Clicked on search button");
+
+        re.takeScreenshot("src/test/resources/screenshots/flipkart_search.png");
+        logger.info("Screenshot taken after search");
     }
-    
-    @Test(priority=2)
-    
-    public void resultclick() throws IOException {
-    	result.clickresult();
-    	re.takescreenshot("src/test/resources/screenshot/result.png");
+
+    @Test(priority = 2)
+    public void resultClick() throws IOException {
+        result.clickFirstResult();
+        logger.info("Clicked on first result");
+
+        re.takeScreenshot("src/test/resources/screenshots/result.png");
+        logger.info("Screenshot taken after clicking result");
     }
 
     @AfterTest
-    public void closeapp() throws IOException {
-        
-        re.getTitle();
+    public void closeApp() {
+        String title = re.getTitle();
+        logger.info("Navigated to page with title: " + title);
+
         closeBrowser();
-        
+        logger.info("Browser closed");
     }
 }

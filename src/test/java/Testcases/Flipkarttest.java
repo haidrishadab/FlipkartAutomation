@@ -8,7 +8,8 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Test;
-import  Baseclass.libarrayclass;
+
+import baseclass.LibraryClass;
 
 public class Flipkarttest {
 		
