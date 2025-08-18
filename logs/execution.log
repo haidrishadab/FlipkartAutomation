@@ -3952,3 +3952,138 @@ java.io.FileNotFoundException: .\src\test\resources\configuration.properties (Ac
 2025-08-18 12:49:10 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
 2025-08-18 12:49:10 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
 2025-08-18 12:49:10 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:18:03 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:18:03 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:18:12 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:18:12 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:18:15 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:18:15 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:18:15 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:18:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'iPhone' into the search field...
+2025-08-18 13:18:31 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'iPhone'
+2025-08-18 13:18:31 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: IPhone- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:18:31 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:18:31 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:18:31 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:18:32 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:18:32 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:18:33 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:18:33 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:18:35 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:18:35 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:18:38 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:18:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:18:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:18:39 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Samsung' into the search field...
+2025-08-18 13:18:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Samsung'
+2025-08-18 13:18:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Samsung- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:18:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:18:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:18:54 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:18:54 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:18:54 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:18:54 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:18:54 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:18:56 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:18:56 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:19:00 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:19:00 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:19:00 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:19:00 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Laptop' into the search field...
+2025-08-18 13:19:14 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Laptop'
+2025-08-18 13:19:14 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Laptop- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:19:14 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:19:14 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:19:15 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:19:15 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:19:15 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:22:38 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:22:38 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:22:44 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:22:44 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:22:48 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:22:48 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:22:48 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:22:48 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'iPhone' into the search field...
+2025-08-18 13:23:02 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'iPhone'
+2025-08-18 13:23:02 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: IPhone- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:23:02 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:23:02 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:23:03 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:23:03 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:23:03 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:23:04 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:23:04 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:23:07 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:23:07 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:23:12 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:23:12 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:23:12 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:23:12 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Samsung' into the search field...
+2025-08-18 13:23:27 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Samsung'
+2025-08-18 13:23:27 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Samsung- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:23:27 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:23:27 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:23:28 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:23:29 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:23:29 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 13:23:29 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 13:23:29 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 13:23:31 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 13:23:31 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 13:23:36 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 13:23:36 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 13:23:36 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 13:23:36 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Laptop' into the search field...
+2025-08-18 13:23:52 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Laptop'
+2025-08-18 13:23:52 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Laptop- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 13:23:52 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 13:23:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 13:23:53 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 13:23:54 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 13:23:54 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 14:22:16 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 14:22:16 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 14:22:21 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 14:22:21 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 14:22:24 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 14:22:24 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 14:22:24 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 14:22:24 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'iPhone' into the search field...
+2025-08-18 14:22:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'iPhone'
+2025-08-18 14:22:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: IPhone- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 14:22:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 14:22:38 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 14:22:39 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 14:22:39 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 14:22:39 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 14:22:40 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 14:22:40 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 14:22:41 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 14:22:41 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 14:22:44 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 14:22:44 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 14:22:44 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 14:22:44 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Samsung' into the search field...
+2025-08-18 14:22:58 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Samsung'
+2025-08-18 14:22:58 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Samsung- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 14:22:58 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 14:22:58 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 14:22:58 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 14:22:59 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 14:22:59 [main] INFO  baseclass.LibraryClass - Closed Browser
+2025-08-18 14:22:59 [main] INFO  baseclass.LibraryClass - Read property file successfully
+2025-08-18 14:22:59 [main] INFO  baseclass.LibraryClass - Launching browser: chrome
+2025-08-18 14:23:00 [main] INFO  baseclass.LibraryClass - Launched Chrome browser
+2025-08-18 14:23:00 [main] INFO  baseclass.LibraryClass - Maximizing the browser
+2025-08-18 14:23:03 [main] INFO  baseclass.LibraryClass - Navigated to URL: https://www.flipkart.com/
+2025-08-18 14:23:03 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Started: Launch Browser and Application =====
+2025-08-18 14:23:03 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Browser launched and application URL opened successfully.
+2025-08-18 14:23:03 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Entering text 'Laptop' into the search field...
+2025-08-18 14:23:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Clicked on search button for 'Laptop'
+2025-08-18 14:23:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Page Title after search: Laptop- Buy Products Online at Best Price in India - All Categories | Flipkart.com
+2025-08-18 14:23:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Search results page verified successfully.
+2025-08-18 14:23:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Verified that search box is displayed, confirming results page is loaded.
+2025-08-18 14:23:16 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - Screenshot captured successfully at src/test/resources/screenshot/flipkartsearch.png
+2025-08-18 14:23:17 [main] INFO  stepDefinitions.SearchStepsWithMultipleValues - ===== Test Completed: Browser Closed =====
+2025-08-18 14:23:17 [main] INFO  baseclass.LibraryClass - Closed Browser
