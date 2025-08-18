@@ -18,7 +18,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class ReusableFunctions {
 
-    private WebDriver driver;
+    public WebDriver driver;
 
     public ReusableFunctions(WebDriver driver) {
         this.driver = driver;
